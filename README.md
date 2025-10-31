@@ -1,0 +1,2 @@
+# aurexz-tradesviz
+journal
